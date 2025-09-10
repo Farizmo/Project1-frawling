@@ -6,7 +6,6 @@ int main() {
     ifstream fileIn;
     fileIn.open("../1000_big_band__jazz_standards.csv");
     if (fileIn) {
-        cout << " please works " << endl;
         string header, name, wiener;
         getline(fileIn,header);
         cout <<header<< endl;
