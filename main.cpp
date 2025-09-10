@@ -1,24 +1,25 @@
+//
+// Created by faris on 9/9/2025.
+//
+
 #include <iostream>
-#include <fstream>
+#include <ostream>
+
+#include "Jazzers.h"
+#include <vector>
 using namespace std;
-// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+
 int main() {
-    ifstream fileIn;
-    fileIn.open("../1000_big_band__jazz_standards.csv");
-    if (fileIn) {
-        string header, name, wiener;
-        getline(fileIn,header);
-        cout <<header<< endl;
-        getline(fileIn, name, ',');
-        getline(fileIn, wiener, ',');
-        cout << name + wiener << endl;
-        while (fileIn) {
-            string temp;
-            getline(fileIn, temp, ',');
-            cout<< temp << endl;
+    vector<Jazzers> jazzers;
+    if (getDataFromFile(jazzers)) {
+        cout << "File read. Size of vector: " << jazzers.size() << endl;
+        for (int i = 0; i < jazzers.size(); i++) {
+            cout << jazzers[i] << endl;
+        }
+        if (jazzers[0] == jazzers[0]) {
+            cout << "Jazzers are equal" << endl;
         }
     }
-    fileIn.close();
-
     return 0;
 }
+
