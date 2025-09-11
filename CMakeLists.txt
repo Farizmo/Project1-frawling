@@ -4,5 +4,4 @@ project(Project1frawling)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(Project1frawling main.cpp
-        Jazzers.cpp
         Jazzers.h)
